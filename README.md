@@ -1,5 +1,5 @@
 # BMI7302 Poster References
-References for BMI7302 Final Project poster: **Learning from the Past: Optimizing Create vs. Reuse Decisions in Defining Research Cohorts**
+References for BMI7302 Final Project poster: **Learning from the Past: Optimizing Creation vs. Reuse of Research Cohort Definitions**
 
 1. Al Sallakh, M. A., Vasileiou, E., Rodgers, S. E., Lyons, R. A., Sheikh, A., & Davies, G. A. (2017). Defining asthma and assessing asthma outcomes using electronic health record data: A systematic scoping review. The European Respiratory Journal, 49(6), 1700204. [https://doi.org/10.1183/13993003.00204-2017](https://doi.org/10.1183/13993003.00204-2017)
 2. Rasmussen, L., Conte, M., Wiley, L., Chapman, M., Chen, F., Walunas, T. L., Wang, L., Guralnik, E., & Liu, H. (2025). Knowledge management resources for computable phenotype definitions: A scoping review. [https://osf.io/zaf65](https://osf.io/zaf65)
